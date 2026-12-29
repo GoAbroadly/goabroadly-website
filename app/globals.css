@@ -307,6 +307,11 @@ select{appearance:none;padding-right:32px;background:#fff url("data:image/svg+xm
 .consent{position:fixed;z-index:55;left:16px;bottom:16px;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgb(11 33 74/.22);padding:18px}
 .gu{line-height:1.75}.gu h1{line-height:1.2;letter-spacing:0}.gu h2{line-height:1.28;letter-spacing:0}
 
+@media (max-width:1300px){
+  .stamp{right:14px;top:-68px;width:104px}
+  .pass-fields{grid-template-columns:.86fr 1.04fr 1.1fr;gap:8px}
+  .pass select{padding-left:10px;padding-right:27px;background-position:right 9px center}
+}
 @media (max-width:1020px){
   .nav,.head .lang{display:none}.burger{display:block;margin-left:0}.head-in .btn{margin-left:auto}
   .hero-in{grid-template-columns:1fr;gap:44px}.hero-note{grid-column:1;margin-top:-20px}
@@ -330,6 +335,7 @@ select{appearance:none;padding-right:32px;background:#fff url("data:image/svg+xm
   .pass-stub small{grid-column:1/-1}
   .pass-fee b{font-size:2.8rem}
   .stamp{width:84px;top:-40px;right:6px}
+  .pass select{padding-left:10px;padding-right:27px;background-position:right 9px center}
   .hero:before,.phead:before{width:430px;right:-250px;top:-170px;opacity:.2}
   .trail:before{display:none}
   .pass-route{gap:10px}.pass-route>div{flex:none}.pass-route svg{flex:1;min-width:0;width:auto}.pass-route span{white-space:nowrap;font-size:.88rem}

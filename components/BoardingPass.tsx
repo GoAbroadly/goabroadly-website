@@ -28,7 +28,7 @@ export function BoardingPass() {
         <div className="pass-fields">
           <label>I have finished<select value={lv} onChange={e => setLv(+e.target.value)}>{levels.map((l, i) => <option key={l[0]} value={i}>{l[0]}</option>)}</select></label>
           <label>English test<select value={en} onChange={e => setEn(+e.target.value)}>{english.map((l, i) => <option key={l} value={i}>{l}</option>)}</select></label>
-          <label>I want to start<select value={it} onChange={e => setIt(+e.target.value)}>{intakes.map((l, i) => <option key={l} value={i}>{l}</option>)}</select></label>
+          <label>I want to start<select value={it} onChange={e => setIt(+e.target.value)}>{intakes.map((l, i) => <option key={l} value={i}>{l.replace('September', 'Sept')}</option>)}</select></label>
         </div>
         <dl className="pass-out" aria-live="polite">
           <div><dt>Next degree</dt><dd><Flip>{levels[lv][1]}</Flip></dd></div>
